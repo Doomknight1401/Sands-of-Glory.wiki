@@ -3,6 +3,9 @@ Hunger is measured from 0 - 20 (Empty - Full food bar) So 1 = half a food icon, 
 Saturation is how long you can go without eating again (Nutrition value)
 
 ## Blackberry ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/blackberry.png)
+
+Stages: ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_0.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_1.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_2.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_3.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_4.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_5.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_6.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blackberry_plant_stage_7.png)
+
 Hunger: 1
 
 Saturation: 1.5
