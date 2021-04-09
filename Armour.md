@@ -1,49 +1,53 @@
 # Bronze ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/bronze_ingot.png)
-Enchantability:
+Enchantability: 15
 
-Durability:
+Toughness: 0
+
+Can be repaired with: Bronze Ingot
 
 ## Bronze Helmet ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/bronze_helmet.png)
-Armour:
+Armour: 2
 
-Toughness:
+Durability: 275
 
 ## Bronze Chest plate ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/bronze_chestplate.png)
-Armour:
+Armour: 5
 
-Toughness:
+Durability: 400
 
 ## Bronze Leggings ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/bronze_leggings.png)
-Armour:
+Armour: 4
 
-Toughness:
+Durability: 375
 
 ## Bronze Boots ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/bronze_boots.png)
-Armour:
+Armour: 2
 
-Toughness:
+Durability: 325
 
 # Steel ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/steel_ingot.png)
-Enchantability:
+Enchantability: 25
 
-Durability:
+Toughness: 2
+
+Can be repaired with: Steel Ingot
 
 ## Steel Helmet ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/steel_helmet.png)
-Armour:
+Armour: 4
 
-Toughness:
+Durability: 375
 
 ## Steel Chest plate ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/steel_chestplate.png)
-Armour:
+Armour: 8
 
-Toughness:
+Durability: 525
 
 ## Steel Leggings ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/steel_leggings.png)
-Armour:
+Armour: 7
 
-Toughness:
+Durability: 475
 
 ## Steel Boots ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/steel_boots.png)
-Armour:
+Armour: 4
 
-Toughness:
+Durability: 400
