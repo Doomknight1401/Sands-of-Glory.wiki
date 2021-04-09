@@ -1,4 +1,3 @@
-# Food
 Hunger is measured from 0 - 20 (Empty - Full food bar) So 1 = half a food icon, 2 = one food icon
 
 Saturation is how long you can go without eating again (Nutrition value)
@@ -27,3 +26,18 @@ Saturation: 1.5
 Hunger: 1
 
 Saturation: 1.5
+
+## Plum ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/plum.png)
+Not implemented yet
+
+## Cherry ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/cherry.png)
+Not implemented yet
+
+## Orange ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/orange.png)
+Not implemented yet
+
+## Peach ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/peach.png)
+Not implemented yet
+
+## Pear ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/pear.png)
+Not implemented yet
