@@ -11,21 +11,29 @@ Hunger: 1
 Saturation: 1.5
 
 ## Blueberry ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/blueberry.png)
+Stages: ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_0.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_1.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_2.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_3.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_4.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_5.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_6.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/blueberry_plant_stage_7.png)
+
 Hunger: 1
 
 Saturation: 1.5
 
 ## Grapes ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/grape.png)
+Stages: ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_0.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_1.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_2.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_3.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_4.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_5.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_6.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/grape_plant_stage_7.png)
+
 Hunger: 1
 
 Saturation: 1.5
 
 ## Strawberry ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/strawberry.png)
+Stages: ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_0.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_1.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_2.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_3.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_4.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_5.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_6.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/strawberry_plant_stage_7.png)
+
 Hunger: 1
 
 Saturation: 1.5
 
 ## Raspberry ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/item/raspberry.png)
+Stages: ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_0.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_1.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_2.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_3.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_4.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_5.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_6.png) ![](https://github.com/Doomknight1401/Sands-of-Glory/blob/master/src/main/resources/assets/sandsofglory/textures/block/raspberry_plant_stage_7.png)
+
 Hunger: 1
 
 Saturation: 1.5
